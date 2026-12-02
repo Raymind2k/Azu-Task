@@ -1,4 +1,4 @@
-# Azure Task Board
+# Azu-Task
 
 A small browser-based task board designed to deploy as an **Azure Static Web App**. Tasks are stored in the browser with `localStorage`, so no database, API, keys, or paid Azure service is required.
 
@@ -15,13 +15,13 @@ Open `index.html` in a modern web browser.
 
 ## Upload to GitHub
 
-Create a new empty GitHub repository, for example `azure-task-board`, then use PowerShell from this folder:
+Create a new empty GitHub repository named `Azu-Task`, then use PowerShell from this folder:
 
 ```powershell
 git init --object-format=sha1 -b main
 git add .
-git commit -m "Add Azure Task Board"
-git remote add origin https://github.com/YOUR-USERNAME/azure-task-board.git
+git commit -m "Add Azu-Task Azure Static Web App"
+git remote add origin https://github.com/YOUR-USERNAME/Azu-Task.git
 git push -u origin main
 ```
 
